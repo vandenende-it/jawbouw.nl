@@ -28,11 +28,11 @@ export default function Navigation() {
     }, [])
 
     const menuItems = [
-        { label: 'Home', path: '#home' },
-        { label: 'Diensten', path: '#diensten' },
-        { label: 'Projecten', path: '#projecten' },
-        { label: 'Over Ons', path: '#over-ons' },
-        { label: 'Contact', path: '#contact' },
+        { label: 'Home', path: '/#home' },
+        { label: 'Diensten', path: '/#diensten' },
+        { label: 'Projecten', path: '/#projecten' },
+        { label: 'Over Ons', path: '/#over-ons' },
+        { label: 'Contact', path: '/#contact' },
     ]
 
     return (
@@ -42,7 +42,7 @@ export default function Navigation() {
         >
             <div className="container px-4 mx-auto flex justify-between items-center">
                 {/* Logo */}
-                <a href="#home" className="relative z-50">
+                <a href="/#home" className="relative z-50">
                     <img
                         src={logo}
                         alt="J.A. van der Wiel"
@@ -63,7 +63,7 @@ export default function Navigation() {
                         </a>
                     ))}
                     <a
-                        href="#contact"
+                        href="/#contact"
                         className={`px-6 py-2 rounded-full font-bold transition-all shadow-md border-2 ${isScrolled
                             ? 'bg-white border-primary-600 text-primary-600 hover:bg-primary-50'
                             : 'bg-primary-600 border-primary-600 text-white hover:bg-primary-700'
@@ -97,7 +97,7 @@ export default function Navigation() {
                                 </a>
                             ))}
                             <a
-                                href="#contact"
+                                href="/#contact"
                                 className="mt-8 px-8 py-3 font-bold rounded-full text-xl transition-colors hover:opacity-90"
                                 style={{ backgroundColor: '#ffffff', color: '#0c4a6e' }} // Hardcoded White BG, Dark Blue Text
                                 onClick={() => setIsMobileMenuOpen(false)}

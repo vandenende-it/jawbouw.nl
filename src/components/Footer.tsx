@@ -7,7 +7,7 @@ export default function Footer() {
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
                     {/* Brand */}
                     <div className="space-y-6">
-                        <a href="#home" className="block">
+                        <a href="/#home" className="block">
                             <img src={logo} alt="J.A. van der Wiel" className="h-16 w-auto" />
                         </a>
                         <p className="text-sm leading-relaxed">
@@ -19,11 +19,11 @@ export default function Footer() {
                     <div>
                         <h4 className="text-white font-bold text-lg mb-6">Navigatie</h4>
                         <ul className="space-y-4">
-                            <li><a href="#home" className="nav-link hover:text-primary-500 transition-colors">Home</a></li>
-                            <li><a href="#diensten" className="nav-link hover:text-primary-500 transition-colors">Diensten</a></li>
-                            <li><a href="#projecten" className="nav-link hover:text-primary-500 transition-colors">Projecten</a></li>
-                            <li><a href="#over-ons" className="nav-link hover:text-primary-500 transition-colors">Over Ons</a></li>
-                            <li><a href="#contact" className="nav-link hover:text-primary-500 transition-colors">Contact</a></li>
+                            <li><a href="/#home" className="nav-link hover:text-primary-500 transition-colors">Home</a></li>
+                            <li><a href="/#diensten" className="nav-link hover:text-primary-500 transition-colors">Diensten</a></li>
+                            <li><a href="/#projecten" className="nav-link hover:text-primary-500 transition-colors">Projecten</a></li>
+                            <li><a href="/#over-ons" className="nav-link hover:text-primary-500 transition-colors">Over Ons</a></li>
+                            <li><a href="/#contact" className="nav-link hover:text-primary-500 transition-colors">Contact</a></li>
                         </ul>
                     </div>
 
@@ -31,10 +31,10 @@ export default function Footer() {
                     <div>
                         <h4 className="text-white font-bold text-lg mb-6">Diensten</h4>
                         <ul className="space-y-4">
-                            <li><a href="#diensten" className="nav-link hover:text-primary-500 transition-colors">Nieuwbouw</a></li>
-                            <li><a href="#diensten" className="nav-link hover:text-primary-500 transition-colors">Verbouw</a></li>
-                            <li><a href="#diensten" className="nav-link hover:text-primary-500 transition-colors">Renovatie</a></li>
-                            <li><a href="#diensten" className="nav-link hover:text-primary-500 transition-colors">Onderhoud</a></li>
+                            <li><a href="/#diensten" className="nav-link hover:text-primary-500 transition-colors">Nieuwbouw</a></li>
+                            <li><a href="/#diensten" className="nav-link hover:text-primary-500 transition-colors">Verbouw</a></li>
+                            <li><a href="/#diensten" className="nav-link hover:text-primary-500 transition-colors">Renovatie</a></li>
+                            <li><a href="/#diensten" className="nav-link hover:text-primary-500 transition-colors">Onderhoud</a></li>
                         </ul>
                     </div>
 

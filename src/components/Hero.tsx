@@ -25,14 +25,14 @@ export default function Hero() {
                         </p>
                         <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
                             <a
-                                href="#contact"
+                                href="/#contact"
                                 className="px-8 py-4 bg-primary-600 hover:bg-primary-700 font-bold rounded-xl shadow-lg shadow-primary-600/20 transition-all transform hover:-translate-y-1 text-center"
                                 style={{ color: '#ffffff' }}
                             >
                                 Start uw Project
                             </a>
                             <a
-                                href="#projecten"
+                                href="/#projecten"
                                 className="px-8 py-4 bg-white hover:bg-gray-50 text-primary-700 font-bold rounded-xl shadow-md border border-gray-200 transition-all transform hover:-translate-y-1 text-center"
                             >
                                 Bekijk ons Werk
