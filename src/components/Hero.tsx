@@ -15,13 +15,13 @@ export default function Hero() {
                             Vakmanschap sinds 2008
                         </span>
                         <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-primary-900 leading-tight mb-6">
-                            Bouwen met <br />
+                            Dé Aannemer voor <br />
                             <span className="text-primary-600">
-                                Oog voor Detail
+                                uw Aanbouw
                             </span>
                         </h1>
                         <p className="text-xl text-gray-600 mb-8 leading-relaxed max-w-xl mx-auto lg:mx-0">
-                            Van complete nieuwbouw tot verfijnde renovaties. Wij realiseren uw woonwensen met passie, precisie en persoonlijk contact.
+                            Van complete aanbouw tot verfijnde renovaties en verbouwingen in Noordwijk. Wij realiseren uw woonwensen met passie, precisie en persoonlijk contact.
                         </p>
                         <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
                             <a

@@ -48,8 +48,8 @@ export default function ContactForm() {
         <section id="contact" className="py-24 bg-primary-50 relative overflow-hidden">
             {/* Background Pattern */}
             <div className="absolute inset-0 opacity-5 pointer-events-none">
-                <img src={figuurzaag} alt="" className="absolute top-10 left-10 w-64 h-auto transform rotate-45" />
-                <img src={vlinderboor} alt="" className="absolute bottom-10 right-10 w-56 h-auto transform -rotate-12" />
+                <img src={figuurzaag} alt="Aannemer gereedschap figuurzaag" className="absolute top-10 left-10 w-64 h-auto transform rotate-45" />
+                <img src={vlinderboor} alt="Aannemer gereedschap vlinderboor" className="absolute bottom-10 right-10 w-56 h-auto transform -rotate-12" />
             </div>
 
             <div className="container px-4 mx-auto relative z-10">

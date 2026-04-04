@@ -41,16 +41,16 @@ export default function Services() {
         <section id="diensten" className="pt-12 pb-24 bg-primary-50 dark:bg-gray-900 relative overflow-hidden">
             {/* Background Pattern */}
             <div className="absolute inset-0 opacity-5 pointer-events-none">
-                <img src={handboor} alt="" className="absolute top-0 left-0 w-64 h-auto transform -rotate-12" />
-                <img src={nijptang} alt="" className="absolute bottom-0 right-0 w-64 h-auto transform rotate-12" />
+                <img src={handboor} alt="Handboor voor timmerwerken" className="absolute top-0 left-0 w-64 h-auto transform -rotate-12" />
+                <img src={nijptang} alt="Nijptang voor bouw en verbouw" className="absolute bottom-0 right-0 w-64 h-auto transform rotate-12" />
             </div>
 
             <div className="container px-4 mx-auto relative z-10">
                 <div className="text-center mb-16">
-                    <h2 className="text-4xl md:text-5xl font-bold text-gray-900 dark:text-white mb-4">Onze Diensten</h2>
+                    <h2 className="text-4xl md:text-5xl font-bold text-gray-900 dark:text-white mb-4">Onze Diensten als Aannemer</h2>
                     <div className="h-1 w-24 bg-primary-500 mx-auto rounded-full"></div>
                     <p className="mt-4 text-xl text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
-                        Wij bieden een breed scala aan diensten voor al uw bouw- en timmerwerken.
+                        Wij bieden een breed scala aan diensten voor al uw aanbouw, verbouw en timmerwerken in Noordwijk.
                     </p>
                 </div>
 

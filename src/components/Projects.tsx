@@ -92,7 +92,7 @@ export default function Projects() {
                                     {/* Small Gallery Preview (if more images) */}
                                     {project.images.length > 1 && (
                                         <div className="absolute -bottom-6 -right-6 w-32 h-24 rounded-lg overflow-hidden shadow-xl border-4 border-white hidden lg:block transform rotate-3">
-                                            <img src={project.images[1]} alt="" className="w-full h-full object-cover" />
+                                            <img src={project.images[1]} alt={`${project.title} detailfoto`} className="w-full h-full object-cover" />
                                             <div className="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition-colors"></div>
                                         </div>
                                     )}

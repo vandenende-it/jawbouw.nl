@@ -8,8 +8,8 @@ export default function About() {
         <section id="over-ons" className="py-24 bg-primary-50 dark:bg-gray-800 relative overflow-hidden">
             {/* Background Pattern */}
             <div className="absolute inset-0 opacity-5 pointer-events-none">
-                <img src={rasp} alt="" className="absolute top-20 right-0 w-80 h-auto transform rotate-45" />
-                <img src={houtenHamer} alt="" className="absolute bottom-10 left-10 w-64 h-auto transform -rotate-12" />
+                <img src={rasp} alt="Aannemer gereedschap rasp" className="absolute top-20 right-0 w-80 h-auto transform rotate-45" />
+                <img src={houtenHamer} alt="Houten hamer voor aanbouw" className="absolute bottom-10 left-10 w-64 h-auto transform -rotate-12" />
             </div>
 
             <div className="container px-4 mx-auto relative z-10">
@@ -35,10 +35,10 @@ export default function About() {
                     </div>
                     <div className="lg:w-1/2 space-y-6">
                         <h2 className="text-4xl md:text-5xl font-bold text-gray-900 dark:text-white">
-                            Vakmanschap & <span className="text-primary-600">Betrouwbaarheid</span>
+                            Dé lokale aannemer in <span className="text-primary-600">Noordwijk</span>
                         </h2>
                         <p className="text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
-                            Met jarenlange ervaring in de bouwsector is J.A. van der Wiel uw betrouwbare partner voor elk project.
+                            Met jarenlange ervaring in de bouwsector is J.A. van der Wiel uw betrouwbare partner voor elk project in Noordwijk en omstreken.
                             Wij geloven in duidelijke communicatie, eerlijke afspraken en een resultaat waar we beiden trots op kunnen zijn.
                         </p>
                         <p className="text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
