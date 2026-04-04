@@ -10,7 +10,7 @@ export default function Hero() {
             <div className="container px-4 mx-auto relative z-10">
                 <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
                     {/* Left Content - Text */}
-                    <div className="lg:w-1/2 animate-fade-in-up text-center lg:text-left">
+                    <div className="relative z-20 lg:w-1/2 animate-fade-in-up text-center lg:text-left">
                         <span className="inline-block px-4 py-1 rounded-full bg-primary-100 text-primary-700 text-sm font-bold tracking-wide uppercase mb-6 border border-primary-200">
                             Vakmanschap sinds 2008
                         </span>
@@ -42,7 +42,7 @@ export default function Hero() {
 
                     {/* Right Content - Logo */}
                     <div className="lg:w-1/2 relative h-[250px] md:h-[600px] w-full mt-6 lg:mt-0 flex items-center justify-center">
-                        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-white rounded-full blur-3xl opacity-60"></div>
+                        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-white rounded-full blur-3xl opacity-60 pointer-events-none"></div>
 
                         <div className="relative z-20 w-full h-full flex items-center justify-center animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
                             <img
