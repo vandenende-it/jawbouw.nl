@@ -24,7 +24,7 @@ export default {
       },
     },
     fontFamily: {
-      sans: ['Montserrat', ...defaultTheme.fontFamily.sans],
+      sans: ['"Montserrat Variable"', 'Montserrat', ...defaultTheme.fontFamily.sans],
     },
     container: {
       center: true,
