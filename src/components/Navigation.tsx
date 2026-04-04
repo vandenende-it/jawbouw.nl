@@ -37,7 +37,7 @@ export default function Navigation() {
 
     return (
         <header
-            className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isScrolled && !isMobileMenuOpen ? 'bg-white/95 backdrop-blur-md shadow-md py-2' : 'bg-transparent py-4'
+            className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 py-4 ${isScrolled && !isMobileMenuOpen ? 'bg-white/95 backdrop-blur-md shadow-md' : 'bg-transparent'
                 }`}
         >
             <div className="container px-4 mx-auto flex justify-between items-center">
@@ -46,7 +46,7 @@ export default function Navigation() {
                     <img
                         src={logo}
                         alt="J.A. van der Wiel"
-                        className={`transition-all duration-300 ${isScrolled && !isMobileMenuOpen ? 'h-12' : 'h-16 md:h-20'} ${isMobileMenuOpen ? 'brightness-0 invert' : ''}`}
+                        className={`transition-all duration-300 h-16 md:h-20 ${isMobileMenuOpen ? 'brightness-0 invert' : ''}`}
                     />
                 </a>
 
