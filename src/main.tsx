@@ -16,7 +16,14 @@ if (!RECAPTCHA_KEY) {
 ReactDOM.createRoot(document.getElementById('root')!).render(
     <React.StrictMode>
         <HelmetProvider>
-            <GoogleReCaptchaProvider reCaptchaKey={RECAPTCHA_KEY}>
+            <GoogleReCaptchaProvider 
+                reCaptchaKey={RECAPTCHA_KEY}
+                scriptProps={{
+                    async: true,
+                    defer: true,
+                    appendTo: 'body'
+                }}
+            >
                 <App />
             </GoogleReCaptchaProvider>
         </HelmetProvider>
