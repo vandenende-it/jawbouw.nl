@@ -1,0 +1,52 @@
+# Webfabrik Jawbouw AI Assistant Rules
+
+## Project Overview
+This project is a React 18 Single Page Application (SPA) built with Vite, TypeScript, and Tailwind CSS. It is deployed on Netlify, using Netlify Functions.
+Note: You may encounter residual Astro configurations (like `.astro` directory or ESLint plugins), but the active application is pure React via Vite.
+
+## Tech Stack
+- **Framework**: React 18
+- **Build Tool**: Vite
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **Routing**: React Router DOM (v6)
+- **State Management / SEO**: React Helmet Async
+- **Testing**: Vitest + React Testing Library + @testing-library/jest-dom
+- **Forms / Email**: custom integrations using Resend, Validator, and react-google-recaptcha-v3
+- **Deployment & Serverless Backend**: Netlify + Netlify Functions (`netlify/functions/`)
+
+## Architecture & File Structure
+- `src/components/`: Reusable, stateless UI components.
+- `src/pages/`: Page-level components corresponding to routes.
+- `src/layouts/`: Wrapper components that provide consistent UI structures (e.g., Headers, Footers).
+- `netlify/functions/`: Serverless functions (like Resend email endpoints).
+- `public/`: Static assets bypassing Vite's module graph (e.g., favored icons).
+
+## Development Guidelines
+
+### 1. Typescript
+- Use strict TypeScript typing for all interfaces, props, and functions.
+- Do not use `any`; use `unknown` if a type is genuinely indeterminable.
+- Define explicit return types for functions, especially React components (`React.FC` or `JSX.Element`).
+
+### 2. React Best Practices
+- Use Functional Components with Hooks. Do not use Class Components.
+- Adhere strictly to the Rules of Hooks.
+- Keep components small and focused on a single responsibility.
+- Use `clsx` and `tailwind-merge` (both in package.json) for dynamically merging Tailwind classes.
+
+### 3. Styling (Tailwind)
+- Avoid inline CSS. Rely extensively on Tailwind utility classes.
+- Encapsulate repeated style patterns into reusable React components rather than creating custom CSS classes unless necessary in `index.css`.
+
+### 4. Routing & SEO
+- Use `react-router-dom` for navigation (`useNavigate`, `Link`, `NavLink`).
+- Integrate `react-helmet-async` on every page component to ensure title tags and meta descriptions are correctly updated for SEO.
+
+### 5. Backend Integrations
+- Netlify Functions act as the backend API.
+- Ensure all API calls from the client use `axios`.
+
+### 6. Testing
+- Write tests using Vitest and React Testing Library.
+- Locate tests in `src/test/` or alongside the component. Ensure assertions check for DOM states and accessibility markers.
