@@ -6,7 +6,7 @@ import NotFound from './pages/NotFound'
 
 function App() {
     return (
-        <Router future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
+        <Router>
             <Layout>
                 <Routes>
                     <Route path="/" element={<Home />} />

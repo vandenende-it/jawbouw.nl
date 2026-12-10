@@ -1,5 +1,5 @@
 
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 
 const projects = [
     {
@@ -28,13 +28,20 @@ export default function Projects() {
     const openLightbox = (project: typeof projects[0]) => {
         setSelectedProject(project)
         setCurrentImageIndex(0)
-        document.body.style.overflow = 'hidden' // Prevent scrolling
     }
 
     const closeLightbox = () => {
         setSelectedProject(null)
-        document.body.style.overflow = 'unset' // Restore scrolling
     }
+
+    // Prevent page scrolling while the lightbox is open
+    useEffect(() => {
+        if (!selectedProject) return
+        document.body.style.overflow = 'hidden'
+        return () => {
+            document.body.style.overflow = 'unset'
+        }
+    }, [selectedProject])
 
     const nextImage = (e: React.MouseEvent) => {
         e.stopPropagation()
