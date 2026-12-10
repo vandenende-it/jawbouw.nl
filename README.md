@@ -54,6 +54,23 @@ Run the following commands in your terminal to work with the project:
 - `/netlify/functions/`: Backend serverless endpoints.
 - `/dist/`: Production build output directory (generated on build).
 
+## ✉️ Email (Resend)
+
+The contact form is handled by `netlify/functions/contact.ts`, which sends mail through [Resend](https://resend.com).
+
+- **Resend account**: `jawbouw@webfabrik.nl` (created specifically for this site; Resend's free plan allows one domain per account).
+- **Sender**: `website@jawbouw.nl`, so the `jawbouw.nl` domain must be verified in that Resend account.
+- **Environment variables** (set in the Netlify project `jawbouw`, see `.env.template` for local use):
+
+| Variable | Purpose |
+| :--- | :--- |
+| `RESEND_API` | Resend API key from the account above. |
+| `FORM_TO_EMAIL` | Address that receives contact form submissions. |
+| `RECAPTCHA_SECRET_KEY` | Server-side reCAPTCHA v3 secret. |
+| `VITE_RECAPTCHA_SITE_KEY` | Public reCAPTCHA v3 site key used by the frontend. |
+
+History: the form used SendGrid (2024) and briefly MailerSend (Oct 2025) before moving to Resend (Nov 2025).
+
 ## 🌍 Deployment
 
 This project is configured to be deployed on **Netlify**. 
